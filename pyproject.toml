@@ -1,0 +1,16 @@
+[project]
+name = "edit-router"
+description = "Custom node to detect an edit in a batch of images."
+version = "0.1.0"
+license = {file = "LICENSE"} 
+readme = "README.md"
+
+[project.urls]
+Repository = "https://github.com/clayton-grey/ComfyUI-EditRouter"
+#  Used by Comfy Registry https://registry.comfy.org
+"Bug Tracker" = "https://github.com/clayton-grey/ComfyUI-EditRouter/issues"
+
+[tool.comfy]
+PublisherId = "laboratorygrey"
+DisplayName = "Edit Router"
+Icon = ""
