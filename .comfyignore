@@ -1,0 +1,11 @@
+.git/
+.github/
+.gitignore
+.gitattributes
+.comfyignore
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+tests/
+node.zip

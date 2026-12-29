@@ -1,7 +1,7 @@
 [project]
 name = "edit-router"
-description = "Custom node to detect an edit in a batch of images."
-version = "0.1.0"
+description = "Find the edits in a batch of video frames, split it into shots and join them again. Made for frame interpolation, so no frames are invented across a cut."
+version = "0.2.0"
 license = {file = "LICENSE"} 
 readme = "README.md"
 
